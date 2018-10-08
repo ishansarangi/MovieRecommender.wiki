@@ -1,6 +1,6 @@
-MOVIE SHOWTIMES FINDER
+# MOVIE SHOWTIMES FINDER
 
-Vision:
+## Vision:
 The movie recommender website that everyone trusts to find movie showtimes near the User which are as per his or her movie taste (taking into consideration her previous bookings and marked favorite movies). The recommender shall consider the genre, ratings of the movies and may even take the star casts in the past movies.
 
 The website should have an awesome fluid UI design which makes their experience on their website worth remembrance which will make them come back again. Moreover, suggesting alone isn't enough, the website should also list out the booking sites which offer the tickets and sort them according to their ticket prices, thus, enabling the user to book tickets at the least price for a particular theater/location.
